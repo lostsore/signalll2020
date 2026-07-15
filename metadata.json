@@ -1,0 +1,6 @@
+{
+  "name": "DSP GHS Trading Platform",
+  "description": "A high-performance trading signal, risk management, and market scanning platform implementing the DSP and GHS linear regression algorithms with real-time risk controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
